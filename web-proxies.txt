@@ -1,12 +1,12 @@
 # Web MTProto proxies (tg://webproxy) — автообновление раз в сутки
 # Подключить свежий сервер одним нажатием: https://t.me/webproxy_tgrobot
 tg://webproxy?server=en1.monterentals.me&secret=ddabf13064a3bf0851a02ad67114f842ce
-tg://webproxy?server=freedom-way.sbs&secret=ddaa5f98427e4aa20de5dac5ae855790c7
+tg://webproxy?server=esteghlal.cyou&secret=dd171e95c1eb06e0d955fd5885880dd4c2
 tg://webproxy?server=go.ultraproxy.shop&secret=dd7781b85253bbbf6c34447d0201c30b60
 tg://webproxy?server=ketabkadeh.shop&secret=dd9208a05c87ce82b6fc37858fe391856a
+tg://webproxy?server=magmastyle.shop&secret=dd7d1de86904a5c624c67d841d0c181ebb
 tg://webproxy?server=mtproto.win&secret=dde5544cb710bae52b8bcbc05375921c16
 tg://webproxy?server=quietlinen.top&secret=ddaf79f88a2c8bfcb73bf8ddde9d68c37f
-tg://webproxy?server=vale86.oops.wtf&secret=9fc8d7d1aeee614bd5fa3b760da44dd3
 tg://webproxy?server=web-de3.tgproxy.pink&secret=dde838e5f0a4a9af3ca6cb0c28903a9e80
 tg://webproxy?server=web-fi2.tgproxy.pink&secret=dd3ec02d241ca6a779687f5ecac4b6b1ce
 tg://webproxy?server=web-nl2.tgproxy.pink&secret=ddd192eec08a46d8a77c3abcad78dc3985
