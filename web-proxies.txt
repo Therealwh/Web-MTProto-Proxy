@@ -1,6 +1,5 @@
 # Web MTProto proxies (tg://webproxy) — автообновление раз в сутки
 # Подключить свежий сервер одним нажатием: https://t.me/webproxy_tgrobot
-tg://webproxy?server=en1.monterentals.me&secret=ddabf13064a3bf0851a02ad67114f842ce
 tg://webproxy?server=go.ultraproxy.shop&secret=dd7781b85253bbbf6c34447d0201c30b60
 tg://webproxy?server=quietlinen.top&secret=ddaf79f88a2c8bfcb73bf8ddde9d68c37f
 tg://webproxy?server=web-de3.tgproxy.pink&secret=dde838e5f0a4a9af3ca6cb0c28903a9e80
